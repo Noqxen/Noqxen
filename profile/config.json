@@ -55,7 +55,7 @@
     { "label": "GitHub", "url": "https://github.com/Noqxen", "icon": "github" },
     { "label": "Instagram", "url": "https://www.instagram.com/pukarpoudel67/", "icon": "instagram" },
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/pukar-poudel-702850254/", "icon": "linkedin" },
-    { "label": "Email", "url": "pukarpoudel203@gmail.com", "icon": "gmail" }
+    { "label": "Email", "url": "mailto:pukarpoudel203@gmail.com", "icon": "gmail" }
   ],
   "avatar": "profile/avatar.png",
   "theme": "red"
