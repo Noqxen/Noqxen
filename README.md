@@ -85,7 +85,7 @@
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
     <img src="profile/cards/link-3-dark.svg" alt="LinkedIn" width="23%">
   </picture></a>
-<a href="pukarpoudel203@gmail.com"><picture>
+<a href="mailto:pukarpoudel203@gmail.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
     <img src="profile/cards/link-4-dark.svg" alt="Email" width="23%">
