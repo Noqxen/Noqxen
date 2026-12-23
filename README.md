@@ -1,22 +1,101 @@
-<h1 align="center">Hi 👋, I'm Pukar Poudel</h1>
-<h3 align="center">A passionate learner and developer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pukar33452&label=Profile%20views&color=0e75b6&style=flat" alt="pukar33452" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img src="profile/cards/header-dark.svg" alt="PUKAR - Full stack developer building web apps &amp; bots" width="100%">
+</picture>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pukar33452" alt="pukar33452" /></a> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+  <img src="profile/cards/about-dark.svg" alt="About as a git log" width="100%">
+</picture>
 
-- 🌱 I’m currently learning **Web Development / Software Development / Server Development**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+  <img src="profile/cards/stack-dark.svg" alt="Tech stack" width="100%">
+</picture>
 
-- 💬 Ask me about **Java C++ React Python**
-
-- 📫 How to reach me **pukarpoudel203@gmail.com**
-
-- ⚡ Fun fact **I think I am best**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://discord.gg/BNRfn2SuJ5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="pukarpoudel22" height="30" width="40" /></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img src="profile/cards/stats-dark.svg" alt="GitHub stats" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img src="profile/cards/languages-dark.svg" alt="Languages" width="49%">
+</picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+  <img src="profile/cards/streak-dark.svg" alt="Contribution streak" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
+  <img src="profile/cards/projects-heading-dark.svg" alt="Projects" width="100%">
+</picture>
+
+<p>
+<a href="https://github.com/Noqxen/watchtube"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+  <img src="profile/cards/project-1-dark.svg" alt="watchtube - A lightweight static web app built with HTML, CSS and JavaScript" width="49%">
+</picture></a>
+<a href="https://github.com/Noqxen/First-website"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+  <img src="profile/cards/project-2-dark.svg" alt="First-website - My first full website, with auth, profiles and Supabase" width="49%">
+</picture></a>
+</p>
+
+<p>
+<a href="https://github.com/Noqxen/Discord-Quest-Auto-Completion-Selfbot"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+  <img src="profile/cards/project-3-dark.svg" alt="Discord-Quest-Auto-Completion-Selfbot - Automates Discord quest completion using the Discord API" width="49%">
+</picture></a>
+<a href="https://github.com/Noqxen/Noqxen"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+  <img src="profile/cards/project-4-dark.svg" alt="Noqxen - My GitHub profile README, drawn entirely in animated SVG squares" width="49%">
+</picture></a>
+</p>
+
+<p>
+<a href="https://github.com/Noqxen"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
+  <img src="profile/cards/link-1-dark.svg" alt="GitHub" width="23%">
+</picture></a>
+<a href="https://instagram.com/[USERNAME]"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
+  <img src="profile/cards/link-2-dark.svg" alt="Instagram" width="23%">
+</picture></a>
+<a href="https://linkedin.com/in/[USERNAME]"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
+  <img src="profile/cards/link-3-dark.svg" alt="LinkedIn" width="23%">
+</picture></a>
+<a href="mailto:[YOU@EXAMPLE.COM]"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
+  <img src="profile/cards/link-4-dark.svg" alt="Email" width="23%">
+</picture></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+  <img src="profile/cards/footer-dark.svg" alt="Everything up-to-date" width="100%">
+</picture>
+
+</div>
