@@ -1,0 +1,62 @@
+{
+  "username": "Noqxen",
+  "name": "PUKAR",
+  "role": "Full stack developer building web apps & bots",
+  "location": "[CITY, COUNTRY]",
+  "about": [
+    { "message": "shipping First-website with Supabase auth", "date": "today" },
+    { "message": "writing TypeScript for a Discord quest bot", "date": "this week" },
+    { "message": "built watchtube, a CSS-first static web app", "date": "last month" },
+    { "message": "pushed the first commit", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Discord", "icon": "discord" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "npm", "icon": "npm" }
+  ],
+  "projects": [
+    {
+      "name": "watchtube",
+      "url": "https://github.com/Noqxen/watchtube",
+      "description": "A lightweight static web app built with HTML, CSS and JavaScript",
+      "language": "CSS",
+      "tags": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "name": "First-website",
+      "url": "https://github.com/Noqxen/First-website",
+      "description": "My first full website, with auth, profiles and Supabase",
+      "language": "JavaScript",
+      "tags": ["Supabase", "Auth"]
+    },
+    {
+      "name": "Discord-Quest-Auto-Completion-Selfbot",
+      "url": "https://github.com/Noqxen/Discord-Quest-Auto-Completion-Selfbot",
+      "description": "Automates Discord quest completion using the Discord API",
+      "language": "TypeScript",
+      "tags": ["Discord API", "tsx"]
+    },
+    {
+      "name": "Noqxen",
+      "url": "https://github.com/Noqxen/Noqxen",
+      "description": "My GitHub profile README, drawn entirely in animated SVG squares",
+      "language": "SVG",
+      "tags": ["Profile", "SVG"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/Noqxen", "icon": "github" },
+    { "label": "Instagram", "url": "https://instagram.com/[USERNAME]", "icon": "instagram" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/[USERNAME]", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:[YOU@EXAMPLE.COM]", "icon": "gmail" }
+  ],
+  "avatar": "profile/avatar.jpg",
+  "theme": "red"
+}
