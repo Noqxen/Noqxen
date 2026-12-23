@@ -57,6 +57,6 @@
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/pukar-poudel-702850254/", "icon": "linkedin" },
     { "label": "Email", "url": "pukarpoudel203@gmail.com", "icon": "gmail" }
   ],
-  "avatar": "profile/avatar.jpg",
+  "avatar": "profile/avatar.png",
   "theme": "red"
 }
