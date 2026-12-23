@@ -2,7 +2,7 @@
   "username": "Noqxen",
   "name": "PUKAR",
   "role": "Full stack developer building web apps & bots",
-  "location": "[CITY, COUNTRY]",
+  "location": "Chulachuli-3,Illam",
   "about": [
     { "message": "shipping First-website with Supabase auth", "date": "today" },
     { "message": "writing TypeScript for a Discord quest bot", "date": "this week" },
@@ -53,9 +53,9 @@
   ],
   "links": [
     { "label": "GitHub", "url": "https://github.com/Noqxen", "icon": "github" },
-    { "label": "Instagram", "url": "https://instagram.com/[USERNAME]", "icon": "instagram" },
-    { "label": "LinkedIn", "url": "https://linkedin.com/in/[USERNAME]", "icon": "linkedin" },
-    { "label": "Email", "url": "mailto:[YOU@EXAMPLE.COM]", "icon": "gmail" }
+    { "label": "Instagram", "url": "https://www.instagram.com/pukarpoudel67/", "icon": "instagram" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/pukar-poudel-702850254/", "icon": "linkedin" },
+    { "label": "Email", "url": "pukarpoudel203@gmail.com", "icon": "gmail" }
   ],
   "avatar": "profile/avatar.jpg",
   "theme": "red"
